@@ -10,7 +10,7 @@ The project demonstrates practical applications of Excel data analytics, data pr
 
 ## Dashboard Preview
 
-![Interactive MIS Dashboard](Assets/Interactive MIS Dashboard.png)
+![Interactive MIS Dashboard](Assets/Interactive%20MIS%20Dashboard.png)
 
 ## Key Performance Indicators (KPIs)
 
