@@ -10,7 +10,7 @@ The project demonstrates practical applications of Excel data analytics, data pr
 
 ## Dashboard Preview
 
-![Interactive MIS Dashboard] (Assets/Interactive MIS Dashboard.png)
+![Interactive MIS Dashboard](Assets/Interactive MIS Dashboard.png)
 
 ## Key Performance Indicators (KPIs)
 
@@ -89,7 +89,7 @@ Power Query was used for data preparation and transformation, including:
 
 ## Interactive Dashboard Walkthrough
 
-[Watch the Dashboard Walkthrough Video](https://youtu.be/3EQJ9V7--Ws)
+[Watch the Dashboard Walkthrough Video]([Assets/Dashboard-Walkthrough.mp4](https://youtu.be/3EQJ9V7--Ws))
 
 ## Project Documentation
 
