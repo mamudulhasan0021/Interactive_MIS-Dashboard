@@ -95,7 +95,7 @@ Power Query was used for data preparation and transformation, including:
 
 For detailed information about the workbook structure, data dictionary, Power Query transformation steps, PivotTables, dashboard metrics, and business insights, see:
 
-[View Project Documentation (PDF)](Documentation/Project-Documentation.pdf)
+[View Project Documentation (PDF)](Documentation/Interactive MIS Dashboard_ Documentation.pdf)
 
 ## Learning Outcomes
 
